@@ -18,12 +18,12 @@
     "ndarray": "^1.0.18",
     "node-fetch": "^2.6.1",
     "numpy-parser": "^1.0.2",
-    "rollup": "^0.56.4",
+    "rollup": "^4.60.2",
     "rollup-plugin-commonjs": "^8.4.0",
     "rollup-plugin-node-resolve": "^3.0.3",
     "rollup-plugin-svelte": "^4.0.0",
     "serve": "^10.1.2",
-    "svelte": "^1.56.1"
+    "svelte": "^5.55.5"
   },
   "scripts": {
     "build": "rollup -c rollup.config.js && rollup -c rollup.cjs.config.js",
